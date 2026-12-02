@@ -1,0 +1,9 @@
+53770882 GitHub Pages Website
+
+Upload every file and folder from this ZIP directly to the ROOT of the repository:
+53770882.github.io
+
+Important:
+- index.html must be visible directly in the repository root.
+- Do not leave all files inside an extra folder.
+- Keep styles.css, script.js, 404.html, sitemap.xml, robots.txt, .nojekyll and assets/ in the root.
